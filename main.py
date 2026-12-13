@@ -1,9 +1,9 @@
 from glob import*
 from bisect import*
-f,=glob('/input/*')
-a=open(f);next(a);o=[]
+p,=glob('/input/*')
+a=open(p);next(a);o=[]
 for n in a:
  t=[]
- for x in map(int,next(a).split()):t[(i:=bisect_left(t,x)):i+1]=x,
+ for v in map(int,next(a).split()):t[(i:=bisect_left(t,v)):i+1]=v,
  o+=str(len(t)),
-open('/output/'+f[7:-2]+'out','w').write('\n'.join(o))
+open('/output/'+p[7:-2]+'out','w').write('\n'.join(o))
